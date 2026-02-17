@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Ipshita ❤️</title>
+<style>
+body{
+  margin:0;
+  overflow:hidden;
+  height:100vh;
+  font-family:'Segoe UI',sans-serif;
+  text-align:center;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  background: radial-gradient(circle at center, #ff4d6d, #ff99cc, #660000);
+  color:white;
+  position:relative;
+}
+
+/* Stars */
+.star{
+  position:absolute;
+  width:2px;
+  height:2px;
+  background:white;
+  border-radius:50%;
+  opacity:0.8;
+  animation: twinkle 3s infinite;
+}
+@keyframes twinkle{
+  0%,100%{opacity:0.5;}
+  50%{opacity:1;}
+}
+
+/* Fireflies */
+.firefly{
+  position:absolute;
+  width:4px;
+  height:4px;
+  background:yellow;
+  border-radius:50%;
+  opacity:0.7;
+  animation:fly 4s linear infinite;
+}
+@keyframes fly{
+  0%{transform: translate(0,0);}
+  50%{transform: translate(50px,-30px);}
+  100%{transform: translate(0,0);}
+}
+
+/* Heart placeholder */
+.heart{
+  width:260px;
+  height:260px;
+  position:relative;
+  transform:rotate(-45deg);
+  background:linear-gradient(45deg,#ff0033,#ff4d6d);
+  box-shadow:0 0 80px rgba(255,0,0,0.9);
+  animation:pulse 2s infinite;
+  z-index:1;
+}
+.heart:before,
+.heart:after{
+  content:"";
+  position:absolute;
+  width:260px;
+  height:260px;
+  background:linear-gradient(45deg,#ff0033,#ff4d6d);
+  border-radius:50%;
+}
+.heart:before{ top:-130px; left:0; }
+.heart:after{ left:130px; top:0; }
+@keyframes pulse{
+  0%{transform:rotate(-45deg) scale(1);}
+  50%{transform:rotate(-45deg) scale(1.12);}
+  100%{transform:rotate(-45deg) scale(1);}
+}
+
+/* Countdown */
+#countdown{
+  margin:20px;
+  font-size:22px;
+  z-index:2;
+}
+
+/* Typewriter text */
+#birthdayText{
+  font-size:36px;
+  line-height:1.4;
+  white-space:pre-wrap;
+  opacity:0;
+  text-shadow:0 0 10px #ff4d6d;
+  z-index:2;
+}
+
+/* Buttons */
+.buttonContainer{
+  margin-top:50px;
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+  opacity:0;
+  z-index:2;
+}
+.buttonContainer button{
+  padding:15px 40px;
+  font-size:18px;
+  border:none;
+  border-radius:30px;
+  background:#ff4d6d;
+  color:white;
+  cursor:pointer;
+  transition:0.3s;
+}
+.buttonContainer button:hover{
+  background:#ff1e4d;
+}
+
+/* Hearts */
+.heartParticle{
+  position:absolute;
+  width:20px;
+  height:20px;
+  border-radius:50%;
+  opacity:0;
+  z-index:2;
+}
+.redHeart{
+  background:red;
+}
+.pinkHeart{
+  background:hotpink;
+}
+
+/* Sliding letter panel */
+#letterPanel{
+  position:fixed;
+  bottom:-100%;
+  left:50%;
+  transform:translateX(-50%);
+  width:90%;
+  max-width:600px;
+  height:70%;
+  background:linear-gradient(#fff0f5,#ffe6f0);
+  color:#330000;
+  border-radius:20px;
+  box-shadow:0 0 50px rgba(255,0,0,0.6);
+  overflow-y:auto;
+  padding:30px;
+  font-size:16px;
+  line-height:1.5;
+  transition:bottom 0.8s ease, opacity 0.8s ease;
+  opacity:0;
+  z-index:9999;
+}
+#letterPanel.show{
+  bottom:10%;
+  opacity:1;
+}
+#letterPanelClose{
+  position:absolute;
+  top:15px;
+  right:20px;
+  background:#ff4d6d;
+  color:white;
+  border:none;
+  border-radius:50%;
+  width:35px;
+  height:35px;
+  font-size:20px;
+  cursor:pointer;
+}
+
+/* Surprise confetti */
+.confettiParticle{
+  position:absolute;
+  width:10px;
+  height:10px;
+  background:hotpink;
+  opacity:0.9;
+  border-radius:50%;
+  z-index:2;
+}
+</style>
+</head>
+<body>
+
+<div class="heart"></div>
+<div id="countdown"></div>
+<!-- BUTTON ENABLED FOR TESTING -->
+<button id="revealBtn">Click for Surprise ❤️</button>
+<div id="birthdayText"></div>
+
+<div class="buttonContainer">
+  <button id="btnLetter">Click here to view your birthday letter</button>
+  <button id="btnSurprise">Click to see a surprise</button>
+</div>
+
+<div id="letterPanel">
+  <button id="letterPanelClose">&times;</button>
+  <pre>
+Happy birthday Ipshitaa!!!!!!!!!!!!!!!
+
+I genuinely don't know where to begin with but first of all I want to say is thank you for being there,you are the best,you are jolly, you are funloving,strict(sometimes nahi most of the time) but I love that too,tu mummy waali vibe deti hai fir mai tere saath mazaak bhi waise hi karta hoon jaise mummy ke saath karta hoon wahi cheez karta hoon jispe daant padti hai baar baar,tere saath bhi wahi karta hoon and sorry for that but i LOVE DOING IT 
+
+Okay I never would have imagined what would happen in 2025 in my dreams, I though we were never going to be with each other ever but here we are and I am thankful for everything,for the trip,for you sticking around or thoda contribution toh mera bhi hai 
+
+I missed you jab hum baat nahi karte the very much and mai bas mauke dhoondhta tha terese milne ke liye or woh bas family parties mai milte the isliye unke liye itna excited rehta tha kyuki the main fucking reason was to meet you baaki mujhe ghanta kuch farak nahi padta tha aaa sometimes out of nowhere I realise ki agar mai  1 saal pehle waale anjaney ko yeh bolunga ki you are my girlfriend or kitna healthy relationship hai toh woh kitna khush hojaayegaaa thank you ipshita 
+
+The moment I opened my phone and saw your message saying hi,I still remember I was with arpan in mall idk why I started shivering never in my dreams I thought you would message me,I felt so happy its just that I was not able to express,tereko pata hai jab mereko trip ka pata chala ki tu bhi jaa rhi,the feeling ki mujhe kuch bhi karke isse baat karni hai bhale hi bandi naa bane pr dost hi ban jaaye,because I liked being around you.Pr jab trip cancel ho rhi thi tab mai darr gya tha fir maine or bebo ne manaya jaise taise karke and fir trippp huiiiiiiii
+
+kitni acchi trip thi yaar woh but the version I saw of you was the version I never wanna see again,tu bahut sehmi hui si lag rhi thi bahtu zyada ,darri hui, you were not yourself I hated every part of it mujhe lag rha tha ki yeh sab meri wajah se hua kya ki tu aisi hogyii and I just wanted to do something ki tu wapas pehle jaisi hojaaye tereme confidence aajaye pehle jaise,ekdum bold personality hai teri kisike saamne naa jhukne waali tu...... and you are backkkkkkkkkkkkk you are yourself ipshita nowwww, never ever go back to being that ipshita ever again I'll always be standing with you.
+
+I have so much to write pr fir bahut zyada hojaayegaaaaa, you have been so strong throughout your life, jab tune mujhe bataya naa cheezon ke baare mai, i was shocked ki how are you handling it, okay I won't go deep into this aaj sad thodi naa hona hai pagaallllll ladkiii cuttuuu si merrriiiiii
+
+I just want to say ki you can be you when you are with me, no need to be mature, be childish, no need to be strong,be mine,not just your birthday I'll make everyday special for you, I'll do everythingg you just enjoy ab toh bahut hogya ab khush reh tuuuuuuuuuuuuuuuuuuu I am always thereeee!!!!!!!!!
+
+or bahut saari cheezon ke baare mai likhna hai dandiya,diwali bahut saari pr fir bahut bada hojaayega or aapka read karne ki aadat toh hai nahi toh bol doonga tere saamne meet pe
+
+I love you Ipshita!!!! genuinely I mean it by everything I got
+  </pre>
+</div>
+
+<script>
+const btn = document.getElementById("revealBtn");
+const birthdayText = document.getElementById("birthdayText");
+const buttonContainer = document.querySelector(".buttonContainer");
+const letterPanel = document.getElementById("letterPanel");
+const letterClose = document.getElementById("letterPanelClose");
+const btnLetter = document.getElementById("btnLetter");
+const btnSurprise = document.getElementById("btnSurprise");
+const countdown = document.getElementById("countdown");
+
+/* Stars */
+for(let i=0;i<80;i++){
+  let star=document.createElement("div");
+  star.className="star";
+  star.style.top=Math.random()*100+"%";
+  star.style.left=Math.random()*100+"%";
+  star.style.width=1+Math.random()*2+"px";
+  star.style.height=1+Math.random()*2+"px";
+  star.style.animationDuration=(2+Math.random()*3)+"s";
+  document.body.appendChild(star);
+}
+
+/* Fireflies */
+for(let i=0;i<30;i++){
+  let f=document.createElement("div");
+  f.className="firefly";
+  f.style.top=Math.random()*100+"%";
+  f.style.left=Math.random()*100+"%";
+  f.style.animationDuration=(3+Math.random()*3)+"s";
+  document.body.appendChild(f);
+}
+
+/* Countdown (for visual only) */
+function updateCountdown(){
+  let now=new Date();
+  let target=new Date("Feb 18, 2026 00:00:00 GMT+0530");
+  let diff=target-now;
+  let hours=Math.floor(diff/1000/60/60);
+  let minutes=Math.floor((diff/1000/60)%60);
+  let seconds=Math.floor((diff/1000)%60);
+  countdown.textContent=`Time left: ${hours}h ${minutes}m ${seconds}s`;
+}
+setInterval(updateCountdown,1000);
+updateCountdown();
+
+/* Phase 1 Explosion */
+btn.addEventListener("click",()=>{
+  document.body.style.background="radial-gradient(circle at center,#660000,#ff4d6d)";
+  for(let i=0;i<700;i++){
+    let particle=document.createElement("div");
+    particle.className="heartParticle";
+    particle.classList.add(Math.random()>0.5?"redHeart":"pinkHeart");
+    particle.style.left="50%";
+    particle.style.top="50%";
+    particle.style.transition="transform 1s ease-out, opacity 2s ease-in";
+    document.body.appendChild(particle);
+    let x=(Math.random()-0.5)*2000;
+    let y=(Math.random()-0.5)*1200;
+    setTimeout(()=>{particle.style.opacity="1";particle.style.transform=`translate(${x}px, ${y}px) rotate(${Math.random()*1080}deg)`;},10);
+    setTimeout(()=>{particle.style.transition="transform 4s linear, opacity 3s";particle.style.transform+=` translateY(1000px)`;particle.style.opacity="0";},1000);
+    setTimeout(()=>{particle.remove();},5000);
+  }
+  setTimeout(startPhase2,10000);
+});
+
+/* Phase 2: Hearts + typewriter */
+function startPhase2(){
+  document.body.style.background="radial-gradient(circle at center,#ff4d6d,#ff99cc)";
+  setInterval(()=>{
+    let smallHeart=document.createElement("div");
+    smallHeart.className="heartParticle";
+    smallHeart.classList.add(Math.random()>0.5?"redHeart":"pinkHeart");
+    smallHeart.style.width=10+Math.random()*10+"px";
+    smallHeart.style.height=10+Math.random()*10+"px";
+    smallHeart.style.left=Math.random()*100+"%";
+    smallHeart.style.top=Math.random()*100+"%";
+    smallHeart.style.opacity="0";
+    smallHeart.style.transition="transform 2s linear, opacity 3s";
+    document.body.appendChild(smallHeart);
+    setTimeout(()=>{smallHeart.style.opacity="1";smallHeart.style.transform=`scale(${0.5+Math.random()})`;},10);
+    setTimeout(()=>{smallHeart.style.opacity="0";smallHeart.remove();},3000);
+  },50);
+
+  const fullText="Happy birthday to the most preciousss girl of my life ❤️\nHappy birthday Ipshita I love you so much";
+  let index=0;
+  birthdayText.style.opacity="1";
+  const typeInterval=setInterval(()=>{
+    birthdayText.textContent+=fullText[index];
+    index++;
+    if(index>=fullText.length){
+      clearInterval(typeInterval);
+      buttonContainer.style.opacity="1";
+    }
+  },50);
+}
+
+/* Letter panel */
+btnLetter.addEventListener("click",()=>{letterPanel.classList.add("show");});
+letterClose.addEventListener("click",()=>{letterPanel.classList.remove("show");});
+
+/* Surprise */
+btnSurprise.addEventListener("click",()=>{
+
+  // Dark background overlay
+  let overlay = document.createElement("div");
+  overlay.style.position="fixed";
+  overlay.style.top="0";
+  overlay.style.left="0";
+  overlay.style.width="100%";
+  overlay.style.height="100%";
+  overlay.style.background="rgba(0,0,0,0.9)";
+  overlay.style.zIndex="10000";
+  overlay.style.display="flex";
+  overlay.style.justifyContent="center";
+  overlay.style.alignItems="center";
+  document.body.appendChild(overlay);
+
+  // Video element
+  let video = document.createElement("video");
+  video.src="birthday.mp4";  // change to your file name
+  video.controls=true;
+  video.autoplay=true;
+  video.style.maxWidth="90%";
+  video.style.maxHeight="80%";
+  video.style.borderRadius="20px";
+  video.style.boxShadow="0 0 40px hotpink";
+  overlay.appendChild(video);
+
+  // Close on click outside
+  overlay.addEventListener("click",(e)=>{
+    if(e.target===overlay){
+      video.pause();
+      overlay.remove();
+    }
+  });
+
+});
+
+</script>
+</body>
+</html>
